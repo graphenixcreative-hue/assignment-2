@@ -1,0 +1,20 @@
+{
+  "name": "university-auth-portal",
+  "version": "1.0.0",
+  "description": "Authentication and authorization with Node.js, Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "test": "node tests/runTests.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.9.0"
+  }
+}
